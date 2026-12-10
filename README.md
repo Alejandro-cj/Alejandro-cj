@@ -1,36 +1,72 @@
-<h1 align="center">¡Hola! 👋</h1>
+# ¡Hola! Soy Alejandro Cogollo 👋
 
-<p align="center">
-  <img src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" width="300">
-</p>
+### 💻 Backend Developer | Systems Engineering Student | Colombia 🇨🇴
 
-<h2 align="center">¿Cómo estás?</h2>
+Soy estudiante de **Ingeniería de Sistemas** y desarrollador enfocado en el desarrollo backend, la construcción de aplicaciones web y la gestión de bases de datos.
 
-<p align="center">Soy Alejandro, un apasionado Desarrollador Backend de Colombia.</p>
+Me interesa crear soluciones tecnológicas eficientes, escalables y funcionales. Disfruto aprender nuevas tecnologías, enfrentar desafíos de programación y convertir ideas en proyectos reales.
 
-<h2 align="center">Acerca de mí</h2>
+---
 
-<p align="center">
-  📚 Actualmente estoy aprendiendo dataserver<br>
-  🎯 Metas: construir proyectos increíbles y desarrollar todo mi potencial<br>
-  📧 Email: alejandocj2002@gmail.com
-</p>
+## 🚀 Sobre mí
 
-<h2 align="center">Tecnologías que utilizo</h2>
+- 🎓 Estudiante de Ingeniería de Sistemas.
+- 💻 Enfocado en desarrollo Backend y desarrollo web.
+- 🗄️ Experiencia trabajando con bases de datos relacionales y NoSQL.
+- 🤖 Interesado en inteligencia artificial y nuevas tecnologías.
+- 🌱 En constante aprendizaje y crecimiento profesional.
+- 🎯 Mi objetivo: desarrollar soluciones tecnológicas que generen valor.
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" alt="sass logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-plain.svg" height="40" alt="bootstrap logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angular logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo" />
-</p>
+---
+
+## 🛠️ Tecnologías y herramientas
+
+### Frontend
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,angular,sass,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,angular,sass,tailwind,bootstrap)" />
+\</p>
+
+### Backend
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,php,cs,dart,nodejs](https://skillicons.dev/icons?i=java,php,cs,dart,nodejs)" />
+\</p>
+
+### Bases de datos
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,firebase](https://skillicons.dev/icons?i=mysql,postgres,firebase)" /> \</p>
+
+### Herramientas y entornos
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,postman](https://skillicons.dev/icons?i=git,github,vscode,linux,postman)" />
+\</p>
+
+---
+
+## 📊 Estadísticas de GitHub
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&locale=es](https://github-readme-stats.vercel.app/api?username=TU_USUARIO\&show_icons=true\&theme=tokyonight\&hide_border=true\&locale=es)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&locale=es](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO\&layout=compact\&theme=tokyonight\&hide_border=true\&locale=es)" /> \</p>
+
+---
+
+## 📈 Actividad en GitHub
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+## 📫 Conectemos
+
+\<p align="left">   \<a href="mailto\:alejandocj2002\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">   \<i>"La tecnología no solo consiste en escribir código, sino en crear soluciones que transformen ideas en realidad."\</i> \</p>
+
+\<p align="center">   ⭐ Gracias por visitar mi perfil de GitHub. \</p>
+
 
