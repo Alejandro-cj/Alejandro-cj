@@ -1,72 +1,105 @@
-# ¡Hola! Soy Alejandro Cogollo 👋
 
-### 💻 Backend Developer | Systems Engineering Student | Colombia 🇨🇴
+<!-- HEADER -->
+<h1 align="center">Hi there, I'm Alejandro Cogollo 👋</h1>
 
-Soy estudiante de **Ingeniería de Sistemas** y desarrollador enfocado en el desarrollo backend, la construcción de aplicaciones web y la gestión de bases de datos.
+<h3 align="center">
+  Systems Engineer | Backend Developer | Software Development
+</h3>
 
-Me interesa crear soluciones tecnológicas eficientes, escalables y funcionales. Disfruto aprender nuevas tecnologías, enfrentar desafíos de programación y convertir ideas en proyectos reales.
+<p align="center">
+  🇨🇴 Cartagena, Colombia
+</p>
 
----
-
-## 🚀 Sobre mí
-
-- 🎓 Estudiante de Ingeniería de Sistemas.
-- 💻 Enfocado en desarrollo Backend y desarrollo web.
-- 🗄️ Experiencia trabajando con bases de datos relacionales y NoSQL.
-- 🤖 Interesado en inteligencia artificial y nuevas tecnologías.
-- 🌱 En constante aprendizaje y crecimiento profesional.
-- 🎯 Mi objetivo: desarrollar soluciones tecnológicas que generen valor.
-
----
-
-## 🛠️ Tecnologías y herramientas
-
-### Frontend
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,angular,sass,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,angular,sass,tailwind,bootstrap)" />
-\</p>
-
-### Backend
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,php,cs,dart,nodejs](https://skillicons.dev/icons?i=java,php,cs,dart,nodejs)" />
-\</p>
-
-### Bases de datos
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,firebase](https://skillicons.dev/icons?i=mysql,postgres,firebase)" /> \</p>
-
-### Herramientas y entornos
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,postman](https://skillicons.dev/icons?i=git,github,vscode,linux,postman)" />
-\</p>
+<p align="center">
+  <a href="mailto:alejandocj2002@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/Alejandro-cj">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 📊 Estadísticas de GitHub
+## 👨‍💻 About Me
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&locale=es](https://github-readme-stats.vercel.app/api?username=TU_USUARIO\&show_icons=true\&theme=tokyonight\&hide_border=true\&locale=es)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&locale=es](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO\&layout=compact\&theme=tokyonight\&hide_border=true\&locale=es)" /> \</p>
+I'm a Systems Engineering student and Backend Developer from Colombia, passionate about technology, software development, and building solutions that make a difference.
 
----
+I enjoy learning new technologies, developing applications, designing databases, and exploring innovative solutions through programming.
 
-## 📈 Actividad en GitHub
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
----
-
-## 📫 Conectemos
-
-\<p align="left">   \<a href="mailto\:alejandocj2002\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+- 🎓 Systems Engineering student.
+- 💻 Focused on Backend Development and Software Engineering.
+- 🧠 Interested in Artificial Intelligence and emerging technologies.
+- 🚀 Always learning and improving my development skills.
+- 🎯 Goal: Build scalable, efficient, and impactful software solutions.
 
 ---
 
-\<p align="center">   \<i>"La tecnología no solo consiste en escribir código, sino en crear soluciones que transformen ideas en realidad."\</i> \</p>
+## 🛠️ Tech Stack & Tools
 
-\<p align="center">   ⭐ Gracias por visitar mi perfil de GitHub. \</p>
+### 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,java,php,dart,cs,python" />
+</p>
+
+### 🌐 Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,sass,react,angular,tailwind,bootstrap" />
+</p>
+
+### ⚙️ Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,php,java,laravel,codeigniter" />
+</p>
+
+### 🗄️ Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,oracle" />
+</p>
+
+### 🔧 Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180em"
+    src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180em"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="90%"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in collaborating on projects, sharing knowledge, and connecting with other developers.
+
+<p align="center">
+  <a href="mailto:alejandocj2002@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/TU_USUARIO">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>"Great software is built through continuous learning, creativity, and dedication."</i>
+</p>
 
 
