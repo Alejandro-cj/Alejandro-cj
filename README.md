@@ -73,9 +73,9 @@ I enjoy learning new technologies, developing applications, designing databases,
 
 <p align="center">
   <img height="180em"
-    src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+    src="https://github-readme-stats.vercel.app/api?username=Alejandro-cj&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
   <img height="180em"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true" />
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alejandro-cj&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
